@@ -54,7 +54,7 @@ permalink: /{{ path }}/
 ## {{title}}
 
 <p class="cv-intro">
-    I'm a Chief Technology and AI Officer based in Dublin, Ireland, working at the intersection of technology strategy, enterprise software and GRC. I have been working with organisations in regulated industries for over <span id="years-experience">27</span> years, building systems that work reliably, securely and at scale. I believe good technology leadership is about clarity of thinking as much as technical depth, and that AI transformation needs intentional change management. I am a member of the <a href="https://ics.ie/fellows/">Irish Computer Society Fellows Guild</a>.
+    I'm a Chief Technology and AI Officer based in Dublin, Ireland, working at the intersection of technology strategy, enterprise software and GRC. I have been working with organisations in regulated industries for over <span id="years-experience">27</span> years, building systems that work reliably, securely and at scale. I believe good technology leadership is about clarity of thinking as much as technical depth, and that AI transformation needs intentional change management. I am a fellow of the <a href="https://ics.ie/fellows/">Irish Computer Society (FICS)</a>.
 </p>
 
 <h2 class="section-label">What I do</h2>
@@ -65,7 +65,7 @@ permalink: /{{ path }}/
 </p>
 <p class="cv-capability">
     <strong>AI Leadership &amp; Governance</strong>
-    I drive AI adoption from strategy through to implementation, owning the AI-SDLC, the AI Management System (AIMS) and maintaining ISO&nbsp;42001 certification, building AI capability that is sustainable and auditable.
+    I drive AI adoption from strategy through to implementation, owning the AI-SDLC, the AI Management System (AIMS) and maintaining ISO/IEC&nbsp;42001 certification, building AI capability that is sustainable and auditable.
 </p>
 <p class="cv-capability">
     <strong>Software Engineering &amp; IT Leadership</strong>
@@ -73,7 +73,7 @@ permalink: /{{ path }}/
 </p>
 <p class="cv-capability">
     <strong>Security &amp; Data Privacy</strong>
-    I am the business owner of the Information Security Management System (ISMS) and Privacy Information Management System (PIMS), maintaining ISO&nbsp;27001, ISO&nbsp;27701 and HIPAA compliance across multiple global jurisdictions.
+    I am the business owner of the Information Security Management System (ISMS) and Privacy Information Management System (PIMS), maintaining ISO/IEC&nbsp;27001, ISO/IEC&nbsp;27701 and HIPAA compliance across multiple global jurisdictions.
 </p>
 <p class="cv-capability">
     <strong>Project Sponsorship &amp; Delivery</strong>
@@ -100,9 +100,9 @@ permalink: /{{ path }}/
 <h2 class="section-label">Governance, Risk &amp; Compliance</h2>
 
 <div class="cv-tags">
-    <span class="cv-tag">ISO 27001: Information Security</span>
-    <span class="cv-tag">ISO 27701: Data Privacy</span>
-    <span class="cv-tag">ISO 42001: AI Governance</span>
+    <span class="cv-tag">ISO/IEC 27001: Information Security</span>
+    <span class="cv-tag">ISO/IEC 27701: Data Privacy</span>
+    <span class="cv-tag">ISO/IEC 42001: AI Governance</span>
     <span class="cv-tag">HIPAA</span>
 </div>
 
