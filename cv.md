@@ -1,7 +1,7 @@
 ---
 title: About
 description: Declan Bright - Chief Technology and AI Officer based in Dublin, Ireland working at the intersection of technology strategy, enterprise software and GRC. 
-keywords: "Declan Bright,CV,Curriculum Vitae,Resume,CTO,Chief Technology Officer,Chief Software Architect,AI Officer,ArchiMate,GRC,ISO 27001,ISO 27701,ISO 42001,HIPAA,ICS,SAIN,IASA,FICS,ICS Fellow,Dublin"
+keywords: "Declan Bright,CV,Curriculum Vitae,Resume,CTO,Chief Technology Officer,Chief Software Architect,AI Officer,ArchiMate,GRC,ISO 27001,ISO 27701,ISO 42001,EU AI Act,HIPAA,ICS,SAIN,IASA,FICS,ICS Fellow,Dublin"
 date: 2026-06-24
 pagination:
   data: paths
@@ -65,7 +65,7 @@ permalink: /{{ path }}/
 </p>
 <p class="cv-capability">
     <strong>AI Leadership &amp; Governance</strong>
-    I drive AI adoption from strategy through to implementation, owning the AI-SDLC, the AI Management System (AIMS) and maintaining ISO/IEC&nbsp;42001 certification, building AI capability that is sustainable and auditable.
+    I drive AI adoption from strategy through to implementation, owning the AI-SDLC, the AI Management System (AIMS), EU AI Act readiness and maintaining ISO/IEC&nbsp;42001 certification, building AI capability that is sustainable and auditable.
 </p>
 <p class="cv-capability">
     <strong>Software Engineering &amp; IT Leadership</strong>
