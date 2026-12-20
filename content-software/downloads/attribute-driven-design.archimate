@@ -17,7 +17,7 @@
     <element xsi:type="archimate:BusinessProcess" name="Step 1. Review Design Inputs" id="0c936abd-909d-42e3-b68d-a15e5f2c78ae"/>
     <element xsi:type="archimate:BusinessProcess" name="Step 2. Establish the iteration goal based on the (prioritised) Design Inputs" id="a952bece-64b0-48fd-9662-3fbd9d2fc4b8"/>
     <element xsi:type="archimate:BusinessProcess" name="Step 3. Choose one or more elements / aspects of the system to refine" id="1f76d076-302e-4a78-a934-8338fa4639a7"/>
-    <element xsi:type="archimate:BusinessProcess" name="Step 4. Choose one or more design concepts which satisfy the Design Inputs" id="3b78300b-3ced-4737-97bd-64ab69f842c2">
+    <element xsi:type="archimate:BusinessProcess" name="Step 4. Choose two or more design concepts which satisfy the Design Inputs" id="3b78300b-3ced-4737-97bd-64ab69f842c2">
       <documentation>Capture Pro's and Con's</documentation>
     </element>
     <element xsi:type="archimate:BusinessProcess" name="Step 5. Document the design for each concept; sketches / diagrams, data flows, interfaces etc" id="c6d06757-12a1-4591-b760-cb251869df63">

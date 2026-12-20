@@ -3,7 +3,15 @@ title: Software Architecture - Attribute Driven Design
 description: A light-weight, structured approach to software design
 keywords: "software architecture, attribute driven design, ADD 3.0, ADD 3.1"
 date: 2019-03-01
-permalink: "software-architecture-attribute-driven-design/"
+updated: 2026-12-20
+pagination:
+  data: paths
+  size: 1
+  alias: path
+paths:
+  - /
+  - /software/
+permalink: "{{ path }}software-architecture-attribute-driven-design/"
 ---
 
 #  Attribute Driven Design in Software Architecture
@@ -76,8 +84,8 @@ The iteration goal is determined based on a number of factors; the size and comp
 ### Step 3. Choose one or more elements / aspects of the system to refine
 For small projects which can be covered by a single Design Iteration, all elements of the system are considered together. For larger projects, the first iteration is generally scoped to considering the system design at a high level of abstraction, such as choosing a reference architecture, or choosing the primary technology platform or application framework. Subsequent Design Iterations then focus on more specific areas of the system.
 
-### Step 4. Choose one or more design concepts which satisfy the Design Inputs
-At least two options should always be explored. Listing the Pro's and Con's of each helps to highlight the most suitable option. Where appropriate, a Proof-Of-Concept (POC) should be developed to validate the design assumptions, if possible, the output of POC should include quantitative metrics.
+### Step 4. Choose two or more design concepts which satisfy the Design Inputs
+At least two options should always be explored. Listing the Pros and Cons of each helps to highlight the most suitable option. Where appropriate, a Proof-Of-Concept (POC) should be developed to validate the design assumptions, if possible, the output of POC should include quantitative metrics.
 
 ### Step 5. Document the design for each concept; sketches / diagrams, data flows, interfaces etc.
 This will vary based on the elements being designed. Simple diagrams or (photographs of) white board sketches are often sufficient to describe each concept at an early stage.
