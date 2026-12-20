@@ -32,7 +32,7 @@ title: Declan Bright
     <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=2, user-scalable=yes">
     <meta name="google-site-verification" content="2nsIKyb7bWPKJwLWaoydjeY2XTjZgdsT91E8Z2c705k" />
 	<link rel="shortcut icon" href="/favicon.ico?v=3">
-    <link rel="stylesheet" type="text/css" href="{{ '/styles/2026.1.css' | url }}">
+    <link rel="stylesheet" type="text/css" href="{{ '/styles/2026.12.css' | url }}">
 	<link rel="alternate" type="application/atom+xml" href="https://declanbright.com/feed.atom.xml" title="Atom Feed">
 	<link rel="alternate" type="application/feed+json" href="https://declanbright.com/feed.json" title="JSON Feed">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -95,6 +95,7 @@ title: Declan Bright
 	</style>
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <div id="title">
           <a href="/">declan bright</a>
@@ -104,7 +105,7 @@ title: Declan Bright
           </label>
       </div>
     </header>
-    <nav id="menu" class="menu-container">
+    <nav id="menu" class="menu-container" aria-label="Primary navigation">
         <a class="menu-toggle">☰ Menu</a>
         <ul class="menu-item-list animate-duration-medium animate-fade-in" role="menubar">
             <li class="menu-item" role="presentation"><a role="menuitem" href="{{ '/' | url }}">Home</a></li>
@@ -117,9 +118,10 @@ title: Declan Bright
     <noscript>
         <p>This page may not function correctly, your browser does not support JavaScript or JavaScript has been disabled.</p>
     </noscript>
-    <section>
+    <main id="main-content" tabindex="-1">
+		<h1 class="visually-hidden">Declan Bright</h1>
 		{{ content | safe }}
-	</section>
+	</main>
     <a id="footer-button-navtop" href="#title" class="footer-button-primary hidden block">Back to Top</a>
     <footer class="footer-bar animate-duration-medium animate-delay-medium animate-fade-in">
         <div id="footer-github" class="footer-item"></div>

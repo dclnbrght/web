@@ -31,7 +31,7 @@ title: Declan Bright
     <meta name="dcterms.created" content="{{ date }}" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=0.5, maximum-scale=2, user-scalable=yes">
     <link rel="shortcut icon" href="/favicon.ico?v=3">
-    <link rel="stylesheet" type="text/css" href="{{ '/styles/2026.1.css' | url }}">
+    <link rel="stylesheet" type="text/css" href="{{ '/styles/2026.12.css' | url }}">
     <link rel="alternate" type="application/atom+xml" href="https://declanbright.com/feed.atom.xml" title="Atom Feed">
     <link rel="alternate" type="application/feed+json" href="https://declanbright.com/feed.json" title="JSON Feed">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,6 +39,7 @@ title: Declan Bright
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&display=swap">
   </head>
   <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
     <header>
       <div id="title">
           <a href="/">declan bright</a>
@@ -48,7 +49,7 @@ title: Declan Bright
           </label>
       </div>
     </header>
-    <nav id="menu" class="menu-container">
+    <nav id="menu" class="menu-container" aria-label="Primary navigation">
         <a class="menu-toggle">☰ Menu</a>
         <ul class="menu-item-list animate-duration-medium animate-fade-in" role="menubar">
             <li class="menu-item" role="presentation"><a role="menuitem" href="{{ '/' | url }}">Home</a></li>
@@ -61,7 +62,8 @@ title: Declan Bright
     <noscript>
         <p>This page may not function correctly, your browser does not support JavaScript or JavaScript has been disabled.</p>
     </noscript>
-    <article class="reader" role="main">
+    <main id="main-content" tabindex="-1">
+    <article class="reader">
       {{ content | safe }}
       {% if tags and tags.includes('article') %}
       {% set lastUpdated = updated or page.date %}
@@ -69,6 +71,7 @@ title: Declan Bright
       month: 'short', day: 'numeric' }) }}</div>
       {% endif %}
 		</article>
+    </main>
     <a id="footer-button-navtop" href="#title" class="footer-button-primary hidden block">Back to Top</a>
     <footer class="footer-bar animate-duration-medium animate-delay-medium animate-fade-in">
         <div id="footer-github" class="footer-item"></div>

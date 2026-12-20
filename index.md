@@ -98,8 +98,8 @@ layout: layouts/home.njk
 </section>
 
 <!-- Featured latest article -->
-<div class="home-featured animate-duration-medium animate-fade-in">
-    <h2 class="section-label">Latest Article</h2>
+<section class="home-featured animate-duration-medium animate-fade-in" aria-labelledby="latest-article-heading">
+    <h2 id="latest-article-heading" class="section-label">Latest Article</h2>
     <a href="/ai/junior-roles-need-to-be-redefined/">
         <div class="home-featured-image" style="background-image:url('/content-software/images/junior-roles-need-to-be-redefined.webp');"></div>
         <p class="home-featured-title">Junior Roles Need To Be Redefined. So, How Should We Do That?</p>
@@ -108,10 +108,10 @@ layout: layouts/home.njk
         </p>
         <span class="home-featured-read">Read article →</span>
     </a>
-</div>
+</section>
 
-<h2 class="section-label">News</h2>
-
+<section aria-labelledby="news-heading">
+<h2 id="news-heading" class="section-label">News</h2>
 <div class="card-container">
     <div class="card">
         <a href="/media/irish-computer-society-fellowship/">
@@ -147,9 +147,10 @@ layout: layouts/home.njk
         </a>
     </div>
 </div>
+</section>
 
-<h2 class="section-label">Recent Articles</h2>
-
+<section aria-labelledby="recent-articles-heading">
+<h2 id="recent-articles-heading" class="section-label">Recent Articles</h2>
 <div class="card-container">
     <div class="card">
         <a href="/ai/ai-literacy-is-your-legal-obligation/">
@@ -279,7 +280,9 @@ layout: layouts/home.njk
         </a>
     </div>
 </div>
-<h2 class="section-label">Software Projects</h2>
+</section>
+<section aria-labelledby="software-projects-heading">
+<h2 id="software-projects-heading" class="section-label">Software Projects</h2>
 <div class="card-container">
     <div class="card">
         <a href="/software/archiscribe-mcp-server/">
@@ -315,7 +318,9 @@ layout: layouts/home.njk
         </a>
     </div>
 </div>
-<h2 class="section-label">Electronics</h2>
+</section>
+<section aria-labelledby="electronics-heading">
+<h2 id="electronics-heading" class="section-label">Electronics</h2>
 <div class="card-container">
     <div class="card">
         <a href="/electronics/guitar-pedal-copper-drive-design-build">
@@ -384,3 +389,4 @@ layout: layouts/home.njk
     </div>
     -->
 </div>
+</section>
