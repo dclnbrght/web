@@ -104,7 +104,7 @@ layout: layouts/home.njk
         <div class="home-featured-image" style="background-image:url('/content-software/images/software-architecture-for-humans.webp');"></div>
         <p class="home-featured-title">Software Architecture for Humans</p>
         <p class="home-featured-desc">
-            AI agents are useful during the software architecture design process but its vital to keep the important parts human.
+            AI agents are useful during the software architecture design process but it's vital to keep the important parts human.
         </p>
         <span class="home-featured-read">Read article →</span>
     </a>
