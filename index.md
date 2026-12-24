@@ -100,11 +100,11 @@ layout: layouts/home.njk
 <!-- Featured latest article -->
 <section class="home-featured animate-duration-medium animate-fade-in" aria-labelledby="latest-article-heading">
     <h2 id="latest-article-heading" class="section-label">Latest Article</h2>
-    <a href="/ai/junior-roles-need-to-be-redefined/">
-        <div class="home-featured-image" style="background-image:url('/content-software/images/junior-roles-need-to-be-redefined.webp');"></div>
-        <p class="home-featured-title">Junior Roles Need To Be Redefined. So, How Should We Do That?</p>
+    <a href="/software/software-architecture-for-humans/">
+        <div class="home-featured-image" style="background-image:url('/content-software/images/software-architecture-for-humans.webp');"></div>
+        <p class="home-featured-title">Software Architecture for Humans</p>
         <p class="home-featured-desc">
-            Expectations of new hires are changing. Employers in AI-exposed occupations are asking junior candidates for judgement, oversight and communication skills that were previously expected after several years in the job.
+            AI agents are useful during the software architecture design process but its vital to keep the important parts human.
         </p>
         <span class="home-featured-read">Read article →</span>
     </a>
@@ -152,6 +152,17 @@ layout: layouts/home.njk
 <section aria-labelledby="recent-articles-heading">
 <h2 id="recent-articles-heading" class="section-label">Recent Articles</h2>
 <div class="card-container">
+    <div class="card">
+        <a href="/ai/junior-roles-need-to-be-redefined/">
+            <div class="card-header">
+                <div class="card-header-image" style="background-image:url('/content-software/images/junior-roles-need-to-be-redefined.webp');background-size:100%;"></div>
+            </div>
+            <div class="card-body">
+                <strong>Junior Roles Need To Be Redefined</strong>
+                <br>So, How Should We Do That?
+            </div>
+        </a>
+    </div>
     <div class="card">
         <a href="/ai/ai-literacy-is-your-legal-obligation/">
             <div class="card-header">
@@ -236,7 +247,7 @@ layout: layouts/home.njk
             </div>
         </a>
     </div>
-    <div class="card">
+    <!-- <div class="card">
         <a href="/software/fullstack-software-engineers-in-the-ai-era/">
             <div class="card-header">
                 <div class="card-header-image" style="background-image:url('/content-software/images/fullstack-software-engineer.webp');background-size:100%;"></div>
@@ -245,7 +256,7 @@ layout: layouts/home.njk
                 <strong>Fullstack Software Engineers Are Well Positioned In the AI Era</strong>
             </div>
         </a>
-    </div>
+    </div> -->
     <div class="card">
         <a href="/software/ai-assisted-threat-modelling/">
             <div class="card-header">

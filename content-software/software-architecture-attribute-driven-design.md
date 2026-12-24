@@ -147,6 +147,7 @@ Ideally, the Design Document is created in a team wiki to promote collaboration.
 
 ## Further Reading
 
+- [Software Architecture for Humans](/software/software-architecture-for-humans/)
 - [Attribute Driven Design with Threat Modelling](/software-architecture-attribute-driven-design-threat-modelling)
 
 <div id="comments" class="comments"></div>

@@ -6,6 +6,9 @@ keywords: "Software Architecture,Software Engineering,IASA"
 
 ## Software Architecture
 
+[Software Architecture for Humans](software-architecture-for-humans/) \
+Use AI for software architecture design but keep the important parts human.
+
 [Attribute Driven Design in Software Architecture](/software-architecture-attribute-driven-design/) \
 A light-weight, structured approach to software design.
 
