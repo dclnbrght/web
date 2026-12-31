@@ -136,13 +136,13 @@ layout: layouts/home.njk
         </a>
     </div>
     <div class="card">
-        <a href="/ai/strategic-ai-network/">
+        <a href="/media/ai-transformation-readiness-training-course/">
             <div class="card-header">
                 <div class="card-header-image" style="background-image:url('/content-media/images/sain-logo-org.webp');background-size:100%;"></div>
             </div>
             <div class="card-body">
-                <strong>Strategic AI Network</strong>
-                <br>Executive Committee Membership
+                <strong>AI Transformation Readiness</strong>
+                <br>A SAIN Training Course
             </div>
         </a>
     </div>
