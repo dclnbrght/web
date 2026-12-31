@@ -37,6 +37,8 @@ Your company or your boss aren't imposing AI on you or your work by choice. This
 
 This doesn't mean we're helpless. Acceptance of change, becoming AI literate and overcoming the urge to resist, are the first critical steps. The people who sail through periods of change have a distinct mindset compared to those who struggle to adapt.
 
+## High Agency
+
 So what separates the people who adapt from those who struggle? It's not just a skills challenge; it comes down to the concept of *"High Agency"*. The word *agency* is used here to describe human behaviour, not AI agents.
 
 > **High Agency** is the personal belief that you are empowered to enact change, and you follow through by taking action. 
