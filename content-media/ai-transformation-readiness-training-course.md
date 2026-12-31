@@ -12,7 +12,10 @@ permalink: "/media/ai-transformation-readiness-training-course/"
 
 AI is changing how knowledge work gets done. This self-paced course is designed to help you understand what that means for your role and how to plan your next steps.
 
-I co-developed it for the [Irish Computer Society (ICS)](https://ics.ie/), with the [Strategic AI Network (SAIN)](https://ics.ie/sain/), drawing on real-world experience to offer a practical route to an AI-transformed workplace.
+I co-developed it for the [Irish Computer Society (ICS)](https://ics.ie/), with the [Strategic AI Network (SAIN)](https://ics.ie/sain/), drawing on real-world experience to offer practical preparation for an AI-transformed workplace.
+
+> [View the AI Transformation Readiness course](https://ics.ie/sain-ai-course/) (*free for a limited time*)
+
 
 ## What you'll learn
 
@@ -20,15 +23,12 @@ Three video chapters, each with a workbook:
 
 ### Mindset for AI Transformation
 
-Prepare for change. You will explore fixed and growth mindsets in the context of AI transformation, and learn what it means to have *high agency*. You will assess your own behaviour across four dimensions and identify where you sit on the AI adoption curve.
+Prepare for change. You'll explore fixed and growth mindsets in the context of AI transformation, and learn what it means to have [*high agency*](/ai/the-mindset-for-navigating-ai-transformation/). You'll assess your own behaviour across four dimensions and identify where you sit on the AI adoption curve.
 
 ### Your Changing Role
 
-Understand what is shifting in your work right now. You will reframe your professional value from task execution to judgement, oversight and creativity. You will also explore which tasks are most exposed to automation, how boundaries between traditionally distinct roles are blurring, and why directing AI agents is becoming a core professional skill for everyone.
+Understand what is shifting in your work right now. You'll reframe your professional value from task execution to judgement, oversight and creativity. You'll also explore which tasks are most exposed to automation, how boundaries between traditionally distinct roles are blurring, and why directing AI agents is becoming a core professional skill for everyone.
 
 ### Career Planning and Continuous Growth
 
-Look ahead and plan your career path. You will discover emerging roles and what it means to be an AI-native worker. You will also learn how to build an AI portfolio that demonstrates your capability and establish continuous learning habits in a fast-changing field.
-
-> [View the AI Transformation Readiness course](https://ics.ie/sain-ai-course/) (*free for a limited time*)
-
+Look ahead and plan your career path. You'll discover emerging roles and what it means to be an AI-native worker. You'll also learn how to build an AI portfolio that demonstrates your capability and establish continuous learning habits in a fast-changing field.
