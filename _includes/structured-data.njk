@@ -34,9 +34,6 @@
     "isPartOf": {
       "@id": websiteId
     },
-    "about": {
-      "@id": personId
-    },
     "inLanguage": site.language
   }
 ] %}
@@ -60,4 +57,4 @@
     "inLanguage": site.language
   }]) %}
 {% endif %}
-<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": graph } | jsonLd | safe }}</script>
+    <script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": graph } | jsonLd | safe }}</script>
