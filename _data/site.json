@@ -20,15 +20,11 @@
     "description": "A professional information technology leader working at the intersection of technology strategy, enterprise software and GRC.",
     "memberOf": [
       {
-        "@type": "Organization",
-        "name": "Irish Computer Society",
-        "url": "https://ics.ie/"
-      },
-      {
         "@type": "OrganizationRole",
         "roleName": "Fellow",
         "memberOf": {
           "@type": "Organization",
+          "@id": "https://ics.ie/#organization",
           "name": "Irish Computer Society",
           "url": "https://ics.ie/"
         }
@@ -40,10 +36,8 @@
           "@type": "Organization",
           "name": "Strategic AI Network (SAIN)",
           "url": "https://ics.ie/sain/",
-          "parentOrganization": {
-            "@type": "Organization",
-            "name": "Irish Computer Society",
-            "url": "https://ics.ie/"
+          "parentOrganization": { 
+            "@id": "https://ics.ie/#organization" 
           }
         }
       }
