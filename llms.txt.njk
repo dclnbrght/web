@@ -1,0 +1,32 @@
+---
+layout: false
+permalink: /llms.txt
+eleventyExcludeFromCollections: true
+---
+# {{ site.name }}
+
+> {{ site.description }}
+
+## Main sections
+
+- [Home]({{ site.url }}/): Overview of {{ site.name }}'s work, writing, and projects.
+- [About]({{ site.url }}/about/): Professional background and experience.
+- [Artificial Intelligence]({{ site.url }}/ai/): Articles on AI literacy, transformation, adoption, and governance.
+- [Software]({{ site.url }}/software/): Software architecture, engineering, and software projects.
+- [Electronics]({{ site.url }}/electronics/): Guitar pedal, amplifier, and circuit simulation projects.
+
+## Recent articles
+
+{% for article in collections.article | eleventyFeedHasUrl | reverse | eleventyFeedHead(10) -%}
+- [{{ article.data.title | safe }}]({{ site.url }}{{ article.url }}): {{ article.data.description | safe }}
+{% endfor %}
+
+## Selected projects and resources
+
+- [ArchiScribe MCP Server]({{ site.url }}/software/archiscribe-mcp-server/): An MCP server that gives AI agents access to ArchiMate model information.
+- [ArchiMate Graph Explorer]({{ site.url }}/archimate-graph-explorer/): Browse an ArchiMate model as an interactive graph.
+
+## Feeds
+
+- [Atom feed]({{ site.url }}/feed.atom.xml)
+- [JSON feed]({{ site.url }}/feed.json)
