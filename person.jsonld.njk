@@ -1,0 +1,18 @@
+---
+layout: false
+permalink: /person.jsonld
+eleventyExcludeFromCollections: true
+---
+{{ {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": site.url + "/#person",
+  "name": site.name,
+  "url": site.person.url,
+  "jobTitle": site.person.jobTitle,
+  "workLocation": site.person.workLocation,
+  "description": site.person.description,
+  "memberOf": site.person.memberOf,
+  "honorificSuffix": site.person.honorificSuffix,
+  "knowsAbout": site.person.knowsAbout
+} | jsonLd | safe }}
