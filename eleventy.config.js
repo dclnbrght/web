@@ -1,11 +1,15 @@
 
+import { readFileSync } from "node:fs";
 import { feedPlugin } from "@11ty/eleventy-plugin-rss";
+
+const site = JSON.parse(readFileSync(new URL("./_data/site.json", import.meta.url), "utf8"));
 
 export default function(eleventyConfig) {
 
     eleventyConfig.addLayoutAlias("default", "_includes/layouts/default.njk");
     eleventyConfig.addGlobalData('layout', 'layouts/default.njk');
 	eleventyConfig.addShortcode("year", () => `${new Date().getFullYear()}`);
+    eleventyConfig.addFilter("jsonLd", (value) => JSON.stringify(value).replace(/</g, "\\u003c"));
 
     eleventyConfig.addPassthroughCopy("ads.txt");
     eleventyConfig.addPassthroughCopy("favicon.ico");
@@ -28,12 +32,12 @@ export default function(eleventyConfig) {
 			limit: 10,     		// 0 means no limit
 		},
 		metadata: {
-			language: "en",
-			title: "Declan Bright",
+			language: site.language,
+			title: site.name,
 			subtitle: "",
-			base: "https://declanbright.com/",
+			base: `${site.url}/`,
 			author: {
-				name: "Declan Bright"
+				name: site.name
 			}
 		}
 	});
@@ -46,12 +50,12 @@ export default function(eleventyConfig) {
 			limit: 10,     		// 0 means no limit
 		},
 		metadata: {
-			language: "en",
-			title: "Declan Bright",
+			language: site.language,
+			title: site.name,
 			subtitle: "",
-			base: "https://declanbright.com/",
+			base: `${site.url}/`,
 			author: {
-				name: "Declan Bright"
+				name: site.name
 			}
 		}
 	});

@@ -1,0 +1,40 @@
+{
+  "name": "Declan Bright",
+  "url": "https://declanbright.com",
+  "language": "en",
+  "person": {    
+    "url": "https://declanbright.com/about/",
+    "jobTitle": [
+      "Chief Technology Officer",
+      "Chief Software Architect",
+      "AI Officer"
+    ],
+    "workLocation": {
+      "@type": "Place",
+      "name": "Dublin, Ireland"
+    },
+    "description": "A professional information technology leader working at the intersection of technology strategy, enterprise software and GRC.",
+    "memberOf": [
+      {
+        "@type": "Organization",
+        "name": "Irish Computer Society",
+        "url": "https://ics.ie/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Strategic AI Network (SAIN)",
+        "url": "https://ics.ie/sain/"
+      }
+    ],
+    "honorificSuffix": ["BEng", "MSc", "FICS"],
+    "knowsAbout": [
+      "AI Governance",
+      "AI Transformation",
+      "Governance, Risk & Compliance",
+      "ISO 27001",
+      "ISO 27701",
+      "ISO 42001",
+      "Software Architecture"
+    ]
+  }
+}

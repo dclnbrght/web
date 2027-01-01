@@ -1,0 +1,62 @@
+{% set personId = site.url + "/#person" %}
+{% set websiteId = site.url + "/#website" %}
+{% set pageId = site.url + page.url + "#webpage" %}
+{% set graph = [
+  {
+    "@type": "Person",
+    "@id": personId,
+    "name": site.name,
+    "url": site.person.url,
+    "jobTitle": site.person.jobTitle,
+    "workLocation": site.person.workLocation,
+    "description": site.person.description,
+    "memberOf": site.person.memberOf,
+    "honorificSuffix": site.person.honorificSuffix,
+    "knowsAbout": site.person.knowsAbout
+  },
+  {
+    "@type": "WebSite",
+    "@id": websiteId,
+    "url": site.url + "/",
+    "name": site.name,
+    "publisher": {
+      "@id": personId
+    },
+    "inLanguage": site.language
+  },
+  {
+    "@type": "WebPage",
+    "@id": pageId,
+    "url": site.url + page.url,
+    "name": title,
+    "description": description,
+    "isPartOf": {
+      "@id": websiteId
+    },
+    "about": {
+      "@id": personId
+    },
+    "inLanguage": site.language
+  }
+] %}
+{% if tags and tags.includes("article") and page.date %}
+  {% set graph = graph.concat([{
+    "@type": "BlogPosting",
+    "@id": pageId + "-article",
+    "headline": title,
+    "description": description,
+    "datePublished": page.date.toISOString(),
+    "dateModified": (updated or page.date).toISOString(),
+    "author": {
+      "@id": personId
+    },
+    "publisher": {
+      "@id": personId
+    },
+    "mainEntityOfPage": {
+      "@id": pageId
+    },
+    "inLanguage": site.language
+  }]) %}
+{% endif %}
+<script type="application/ld+json">{{ { "@context": "https://schema.org", "@graph": graph } | jsonLd | safe }}</script>
