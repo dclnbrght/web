@@ -25,9 +25,27 @@
         "url": "https://ics.ie/"
       },
       {
-        "@type": "Organization",
-        "name": "Strategic AI Network (SAIN)",
-        "url": "https://ics.ie/sain/"
+        "@type": "OrganizationRole",
+        "roleName": "Fellow",
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Irish Computer Society",
+          "url": "https://ics.ie/"
+        }
+      },
+      {
+        "@type": "OrganizationRole",
+        "roleName": "Executive Committee Member",
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Strategic AI Network (SAIN)",
+          "url": "https://ics.ie/sain/",
+          "parentOrganization": {
+            "@type": "Organization",
+            "name": "Irish Computer Society",
+            "url": "https://ics.ie/"
+          }
+        }
       }
     ],
     "honorificSuffix": ["BEng", "MSc", "FICS"],
