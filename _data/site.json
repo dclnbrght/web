@@ -5,6 +5,9 @@
   "description": "Articles and projects by Declan Bright, a technology leader based in Dublin, Ireland. Topics include AI transformation and governance, software architecture, enterprise software, and electronics.",
   "person": {    
     "url": "https://declanbright.com/about/",
+    "sameAs": [
+      "https://github.com/dclnbrght"
+    ],
     "jobTitle": [
       "Chief Technology Officer",
       "Chief Software Architect",
@@ -31,6 +34,7 @@
     "knowsAbout": [
       "AI Governance",
       "AI Transformation",
+      "EU AI Act",
       "Governance, Risk & Compliance",
       "ISO 27001",
       "ISO 27701",
